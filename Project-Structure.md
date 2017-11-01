@@ -4,4 +4,4 @@ The project is organized in two different servers:
 
 Inside of each of these folders, there is two other folder. The folder with the same name as the previous is where settings are defined. The folder with a different name is where the main project code is stored.
 
-The projects follows the organization of a django project which is available in the django documentation.
+The projects follows the structure of a django project which is available in the django documentation.
