@@ -1,0 +1,1 @@
+This page explains how the project connects to fenix and how to change it to connect to another oauth2 service.
