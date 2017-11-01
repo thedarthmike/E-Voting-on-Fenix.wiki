@@ -1,0 +1,1 @@
+This page explains where the information regarding the database is stored and what should be changed in order to change database server.
